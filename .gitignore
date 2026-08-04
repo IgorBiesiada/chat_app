@@ -26,6 +26,7 @@ MANIFEST
 .venv/
 venv/
 ENV/
+.env
 .env/
 
 # --- Django ---
@@ -50,4 +51,3 @@ staticfiles/
 # Ogólne pliki systemowe
 .DS_Store
 Thumbs.db
-.env/
